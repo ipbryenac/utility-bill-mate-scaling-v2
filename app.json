@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Utility Bill-Mate",
-    "slug": "utility-bill-mate",
+    "name": "Utility Bill-Mate v2",
+    "slug": "utility-bill-mate-v2",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -11,11 +11,11 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.utilitybillmate.app",
+      "bundleIdentifier": "com.utilitybillmate.v2",
       "buildNumber": "1"
     },
     "android": {
-      "package": "com.utilitybillmate.app",
+      "package": "com.utilitybillmate.v2",
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#0F766E",
@@ -48,14 +48,14 @@
         }
       ]
     ],
+    "owner": "ipbryenac",
     "extra": {
       "eas": {
-        "projectId": "0dece982-e33b-4783-9b1f-7eb9fa8e2744"
+        "projectId": "da7658fd-2de2-4260-9d42-d8241489f45d"
       }
     },
-    "owner": "ipbryenac",
     "updates": {
-      "url": "https://u.expo.dev/0dece982-e33b-4783-9b1f-7eb9fa8e2744"
+      "url": "https://u.expo.dev/da7658fd-2de2-4260-9d42-d8241489f45d"
     }
   }
 }
